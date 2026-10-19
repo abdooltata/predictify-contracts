@@ -3,6 +3,8 @@
 drop duplicate spec entries, so the contract fits on-chain size limits.
 usage: stripspec.py in.wasm out.wasm"""
 import sys,json,subprocess
+import utils.transport
+import utils.session
 def leb(d,i):
     r=0;s=0
     while True:
